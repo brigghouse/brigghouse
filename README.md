@@ -2,7 +2,19 @@
 
 Cybersecurity and Networks student at the University of East London, interested in network defence, practical security tooling, and machine-learning-based intrusion detection. I build documented projects and use isolated labs or explicitly authorised targets for security testing.
 
-## Featured projects
+## Projects by role
+
+Each repository has tests and a GitHub Actions pipeline, and its README states what was tested and what was not.
+
+| If you are hiring for | Start with |
+|---|---|
+| SOC analyst / detection engineering | [sentinel-detections-azure](https://github.com/brigghouse/sentinel-detections-azure) (18 KQL rules run on the Kusto emulator in CI) · [alert-triage-llm](https://github.com/brigghouse/alert-triage-llm) (alert triage with LLM guardrails, evaluated on public attack datasets) · [soc-homelab](https://github.com/brigghouse/soc-homelab) (Wazuh rules and Sigma detections) |
+| DevSecOps / cloud security | [secure-api-platform](https://github.com/brigghouse/secure-api-platform) (OWASP API Top 10 controls, fuzzing and ZAP in CI, signed image) · [iac-aws-secure-baseline](https://github.com/brigghouse/iac-aws-secure-baseline) (Terraform, SCPs and policy-as-code, mutation-tested) · [k8s-observability-lab](https://github.com/brigghouse/k8s-observability-lab) |
+| Platform / SRE | [k8s-observability-lab](https://github.com/brigghouse/k8s-observability-lab) (Helm, Kyverno, SLO burn-rate alerts, chaos test on kind) · [secure-api-platform](https://github.com/brigghouse/secure-api-platform) · [network-automation-lab](https://github.com/brigghouse/network-automation-lab) |
+| Network / NOC | [network-automation-lab](https://github.com/brigghouse/network-automation-lab) (OSPF, BGP, VLANs, firewall and VPN as code, Batfish and live tests) · [it-support-automation](https://github.com/brigghouse/it-support-automation) |
+| IT support / service desk | [it-support-automation](https://github.com/brigghouse/it-support-automation) (PowerShell joiner/mover/leaver, Pester tests, ITIL tickets and KB in English and Spanish) · [network-automation-lab](https://github.com/brigghouse/network-automation-lab) |
+
+## Earlier projects
 
 - [RT-MLIDS](https://github.com/brigghouse/RT-MLIDS) — a streaming network intrusion-detection research project using a stacked ensemble, with benchmark and adversarial-robustness evaluations. Results and limitations are documented in the repository.
 - [External Recon Toolkit](https://github.com/brigghouse/external-recon-toolkit) — passive checks for DNS and email security, TLS, HTTP security headers, and public asset hygiene. Intended for authorised reviews.
@@ -22,6 +34,7 @@ I'm also exploring a security handover workflow for web agencies.
 
 - [LinkedIn](https://linkedin.com/in/ian-brighouse-349548338)
 - [ResearchGate preprint](https://doi.org/10.13140/RG.2.2.16609.47201/1)
+- [ORCID 0009-0000-5309-8900](https://orcid.org/0009-0000-5309-8900)
 - [University of East London](https://www.uel.ac.uk/)
 
 Security work is limited to systems I own or have explicit permission to assess.
