@@ -30,10 +30,11 @@ I'm also exploring a security handover workflow for web agencies.
 - Intrusion detection, XGBoost, scikit-learn, and model robustness
 - Active Directory security in isolated training environments
 
+
 ## Links
 
 - [LinkedIn](https://linkedin.com/in/ian-brighouse-349548338)
-- [ResearchGate preprint](https://doi.org/10.13140/RG.2.2.16609.47201/1)
+- [ResearchGate RT-MLIDS record](https://www.researchgate.net/publication/403418057)
 - [ORCID 0009-0000-5309-8900](https://orcid.org/0009-0000-5309-8900)
 - [University of East London](https://www.uel.ac.uk/)
 
