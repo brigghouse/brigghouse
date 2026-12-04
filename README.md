@@ -4,11 +4,11 @@ Cybersecurity and Networks student at the University of East London, interested 
 
 ## Projects by role
 
-Each repository has tests and a GitHub Actions pipeline, and its README states what was tested and what was not.
+Project READMEs describe their own evidence and validation status. The SOC lab is still being brought online; I do not claim live Wazuh alert ingestion yet.
 
 | If you are hiring for | Start with |
 |---|---|
-| SOC analyst / detection engineering | [sentinel-detections-azure](https://github.com/brigghouse/sentinel-detections-azure) (18 KQL rules run on the Kusto emulator in CI) · [alert-triage-llm](https://github.com/brigghouse/alert-triage-llm) (alert triage with LLM guardrails, evaluated on public attack datasets) · [soc-homelab](https://github.com/brigghouse/soc-homelab) (Wazuh rules and Sigma detections) |
+| SOC analyst / detection engineering | [Six-track SOC portfolio and evidence roadmap](https://github.com/brigghouse/soc-homelab/blob/main/docs/portfolio-roadmap.md): Wazuh/AD home lab, portable Sigma, Sentinel KQL, human-reviewed LLM triage, hybrid identity case correlation, and MAVLink-to-SOC case export. Lab telemetry remains in progress; synthetic and saved-SITL evidence is labelled. |
 | DevSecOps / cloud security | [secure-api-platform](https://github.com/brigghouse/secure-api-platform) (OWASP API Top 10 controls, fuzzing and ZAP in CI, signed image) · [iac-aws-secure-baseline](https://github.com/brigghouse/iac-aws-secure-baseline) (Terraform, SCPs and policy-as-code, mutation-tested) · [k8s-observability-lab](https://github.com/brigghouse/k8s-observability-lab) |
 | Platform / SRE | [k8s-observability-lab](https://github.com/brigghouse/k8s-observability-lab) (Helm, Kyverno, SLO burn-rate alerts, chaos test on kind) · [secure-api-platform](https://github.com/brigghouse/secure-api-platform) · [network-automation-lab](https://github.com/brigghouse/network-automation-lab) |
 | Network / NOC | [network-automation-lab](https://github.com/brigghouse/network-automation-lab) (OSPF, BGP, VLANs, firewall and VPN as code, Batfish and live tests) · [it-support-automation](https://github.com/brigghouse/it-support-automation) |
@@ -16,10 +16,10 @@ Each repository has tests and a GitHub Actions pipeline, and its README states w
 
 ## Earlier projects
 
-- [RT-MLIDS](https://github.com/brigghouse/RT-MLIDS) — a streaming network intrusion-detection research project using a stacked ensemble, with benchmark and adversarial-robustness evaluations. Results and limitations are documented in the repository.
+- [RT-MLIDS](https://github.com/brigghouse/RT-MLIDS) — network intrusion-detection research using a stacked ensemble, with benchmark and adversarial-robustness evaluations. [ResearchGate record](https://www.researchgate.net/publication/403418057) (ResearchGate displays `10.13140/RG.2.2.16609.47201/1`, but DataCite returned 404 on 2026-12-04; do not cite it as a registered DOI). Results and limitations are documented in the repository.
 - [External Recon Toolkit](https://github.com/brigghouse/external-recon-toolkit) — passive checks for DNS and email security, TLS, HTTP security headers, and public asset hygiene. Intended for authorised reviews.
 - [Active Directory lab](https://github.com/brigghouse/ad-pentest-corp-domain-compromise) — an isolated VirtualBox lab report focused on attack paths, evidence, and remediation.
-- [BrighouseSec](https://brighousesec.com/) — my project offering authorised, non-intrusive external security snapshots for small businesses and web teams.
+- [BrighouseSec](https://brighousesec.com/) — evidence packs for UK defence suppliers, command-link evidence for drone makers, and security-questionnaire drafting. The site states that it is not a certification body and does not issue certificates.
 
 I'm also exploring a security handover workflow for web agencies.
 
@@ -35,6 +35,7 @@ I'm also exploring a security handover workflow for web agencies.
 
 - [LinkedIn](https://linkedin.com/in/ian-brighouse-349548338)
 - [ResearchGate RT-MLIDS record](https://www.researchgate.net/publication/403418057)
+- [Verified Zenodo DOI register for five MAVLink preprints](https://github.com/brigghouse/brigghouse/blob/main/doi-register.md)
 - [ORCID 0009-0000-5309-8900](https://orcid.org/0009-0000-5309-8900)
 - [University of East London](https://www.uel.ac.uk/)
 
