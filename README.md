@@ -4,7 +4,7 @@ Cybersecurity and Networks student at the University of East London, interested 
 
 ## Projects by role
 
-Project READMEs describe their own evidence and validation status. On 2026-12-04, the isolated Wazuh lab produced two agent-observed alerts on DC01 for harmless, controlled simulations; the redacted cases are [LAB-OBS-001](https://github.com/brigghouse/soc-homelab/blob/main/incidents/lab-observed/LAB-OBS-001-encoded-powershell.md) and [LAB-OBS-002](https://github.com/brigghouse/soc-homelab/blob/main/incidents/lab-observed/LAB-OBS-002-temporary-account.md). WS01 remains disconnected. This is lab evidence, not production telemetry.
+Project READMEs describe their own evidence and validation status. On 2026-12-04, the isolated Wazuh lab produced two agent-observed alerts on DC01 for harmless, controlled simulations; the redacted cases are [LAB-OBS-001](https://github.com/brigghouse/soc-homelab/blob/main/incidents/lab-observed/LAB-OBS-001-encoded-powershell.md) and [LAB-OBS-002](https://github.com/brigghouse/soc-homelab/blob/main/incidents/lab-observed/LAB-OBS-002-temporary-account.md). Dashboard-to-API authentication is restored and verified; see the [access note](https://github.com/brigghouse/soc-homelab/blob/main/docs/evidence/wazuh-api-access-restored-2026-12-04.md). WS01 remains disconnected. This is lab evidence, not production telemetry.
 
 | If you are hiring for | Start with |
 |---|---|
