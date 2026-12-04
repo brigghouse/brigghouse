@@ -1,6 +1,6 @@
 # Hi, I'm Ian Brighouse
 
-Cybersecurity and Networks student at the University of East London, interested in network defence, practical security tooling, and machine-learning-based intrusion detection. I build documented projects and use isolated labs or explicitly authorised targets for security testing.
+Cybersecurity and Networks student at the University of East London, interested in network defence, practical security tooling, and machine-learning-based intrusion detection. I build documented projects and use isolated labs or explicitly authorised targets for security testing. For a concise SOC hiring review, start with the [featured SOC projects](https://github.com/brigghouse/soc-homelab/blob/main/docs/portfolio-showcase.md) and the [junior SOC evidence matrix](https://github.com/brigghouse/soc-homelab/blob/main/docs/junior-soc-evidence-matrix.md).
 
 ## Projects by role
 
