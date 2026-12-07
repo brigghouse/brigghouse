@@ -12,6 +12,13 @@ I build detections the way a SOC team ships them: written as code, tested agains
 | [sentinel-detections-azure](https://github.com/brigghouse/sentinel-detections-azure) | 18 Microsoft Sentinel analytics rules (Entra ID, Azure, Windows/AD) in KQL and Bicep, each with a triage runbook | Every rule runs on the Kusto emulator in CI against true-positive and near-miss rows, and the DCSync rule against two complete public DCSync recordings; mutation testing catches 89 of 95 filter clauses and lists the other 6 with reasons. |
 | [alert-triage-llm](https://github.com/brigghouse/alert-triage-llm) | Alert triage with an LLM behind guardrails: schema-checked output, a rule-based severity floor, prompt-injection defences | 113 public-dataset alerts with provenance; 91.2% on a 34-alert held-out split, no true positive closed as benign; 35 injection variants tested. |
 
+## AI security and data
+
+| Project | Question | Answer, and how it's checked |
+|---|---|---|
+| [prompt-injection-eval](https://github.com/brigghouse/prompt-injection-eval) | Do prompt-injection detectors work on data they weren't tuned on? | Mostly not: TF-IDF F1 falls from 0.87–0.99 in-distribution to 0.12–0.69 in five of six transfers; ProtectAI's DeBERTa finds 37% of one dataset's attacks; a 1%-false-positive threshold becomes 22% elsewhere. Four pinned public datasets, bootstrap intervals, leave-one-dataset-out test, CI recomputes every number. |
+| [kev-epss-analytics](https://github.com/brigghouse/kev-epss-analytics) | The day before CISA listed a CVE as exploited, would EPSS or CVSS have flagged it? | For CVEs under 30 days old, EPSS ≥ 0.1 flagged 4% and 48% weren't scored yet; for CVEs over a year old it flagged 47% with a median 527 days' warning. dbt + DuckDB pipeline over 910 listings, with data tests that block look-ahead bias. |
+
 More SOC material: [portfolio overview and evidence boundaries](https://github.com/brigghouse/soc-homelab/blob/main/docs/portfolio-showcase.md) · [queue and handover workflow](https://github.com/brigghouse/soc-homelab/blob/main/docs/06-shift-operations.md) · [PCAP investigation of a shell on TCP/53](https://github.com/brigghouse/soc-homelab/blob/main/incidents/network/DNS-PORT-SHELL-001.md) · [offline identity case correlator](https://github.com/brigghouse/soc-homelab/tree/main/tools/hybrid-identity-case-correlator).
 
 ## Other roles
