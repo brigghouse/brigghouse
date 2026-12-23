@@ -1,6 +1,6 @@
 # Ian Brighouse
 
-Final-year BSc (Hons) Cyber Security & Networks, University of East London (graduating July 2027). I am looking for a graduate **SOC analyst / detection engineering** role, remote or in London. Spanish (native) and English (C2).
+Final-year BSc (Hons) Cyber Security & Networks, University of East London (graduating July 2027). I am looking for a graduate **SOC analyst / detection engineering** role, remote or in London. Spanish and English (native, bilingual).
 
 I build detections the way a SOC team ships them: written as code, tested against true positives and near misses, replayed against public attack recordings, and gated in CI. Every result below says what kind of evidence it is: **lab** (my own VMs), **public dataset**, **synthetic**, or **saved SITL**. None of it is production telemetry.
 
@@ -36,7 +36,7 @@ More SOC material: [portfolio overview and evidence boundaries](https://github.c
 - [RT-MLIDS](https://github.com/brigghouse/RT-MLIDS): stacked-ensemble network intrusion detection, evaluated against black-box adversarial attacks ([ResearchGate preprint](https://www.researchgate.net/publication/403418057)).
 - [Active Directory attack lab](https://github.com/brigghouse/ad-pentest-corp-domain-compromise): Kerberoasting → DCSync → Golden Ticket in an isolated lab, with remediation; the detections above cover each step.
 - [External Recon Toolkit](https://github.com/brigghouse/external-recon-toolkit): passive DNS, email security, TLS and header checks for authorised reviews.
-- [BrighouseSec](https://brighousesec.com/): my independent part-time practice (evidence packs for UK defence suppliers, drone command-link evidence). It is not a certification body.
+- [BrighouseSec](https://brighousesec.com/): independent security research. Open-source tools (mavaudit), measurement data and free guides for drone makers and small UK defence suppliers, published with their method and limits. It is not a certification body.
 
 ## Contact
 
