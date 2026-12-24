@@ -1,6 +1,6 @@
 # Ian Brighouse
 
-Final-year BSc (Hons) Cyber Security & Networks, University of East London (graduating July 2027). I am looking for a graduate **SOC analyst / detection engineering** role, remote or in London. Spanish and English (native, bilingual).
+Final-year BSc (Hons) Cyber Security & Networks, University of East London (graduating June 2027). I am looking for a graduate **SOC analyst / detection engineering** role, remote or in London. Spanish and English (native, bilingual).
 
 I build detections the way a SOC team ships them: written as code, tested against true positives and near misses, replayed against public attack recordings, and gated in CI. Every result below says what kind of evidence it is: **lab** (my own VMs), **public dataset**, **synthetic**, or **saved SITL**. None of it is production telemetry.
 
